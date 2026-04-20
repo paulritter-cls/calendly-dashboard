@@ -1,0 +1,260 @@
+.main {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #1a1a1a;
+}
+
+.heading {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.sectionLabel {
+  font-size: 11px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.tokenSection {
+  background: #f7f7f5;
+  border: 0.5px solid #ddd;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.tokenHint {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.tokenHint a { color: #185FA5; }
+
+.tokenRow {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.tokenInput {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 13px;
+  border: 0.5px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  background: #fff;
+}
+
+.tokenInput:focus { border-color: #185FA5; }
+
+.connectBtn {
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  background: #185FA5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.connectBtn:disabled { opacity: 0.6; cursor: default; }
+.connectBtn:hover:not(:disabled) { background: #0C447C; }
+
+.connStatus {
+  font-size: 12px;
+  color: #0F6E56;
+  margin-top: 8px;
+}
+
+.errorBox {
+  background: #FCEBEB;
+  border: 0.5px solid #F09595;
+  border-radius: 8px;
+  padding: 1rem;
+  font-size: 13px;
+  color: #791F1F;
+  margin-bottom: 1rem;
+}
+
+.metricGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.metricCard {
+  background: #f7f7f5;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.metricLabel {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 6px;
+}
+
+.metricValue {
+  font-size: 24px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.card {
+  background: #fff;
+  border: 0.5px solid #ddd;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 600px) {
+  .twoCol { grid-template-columns: 1fr; }
+}
+
+.barRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.barLabel {
+  font-size: 13px;
+  color: #1a1a1a;
+  min-width: 130px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.barTrack {
+  flex: 1;
+  height: 8px;
+  background: #f0f0ee;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+
+.barCount {
+  font-size: 12px;
+  color: #888;
+  min-width: 24px;
+  text-align: right;
+}
+
+.dayLabels {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.dayLabel {
+  font-size: 10px;
+  color: #aaa;
+  text-align: center;
+  margin-bottom: 2px;
+}
+
+.dayGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.dayCell {
+  aspect-ratio: 1;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heatLegend {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.heatLabel {
+  font-size: 11px;
+  color: #888;
+}
+
+.timelineItem {
+  display: flex;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 0.5px solid #eee;
+  align-items: flex-start;
+}
+
+.timelineItem:last-child { border-bottom: none; }
+
+.tlDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #185FA5;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.tlDotPast { background: #bbb; }
+
+.tlTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.tlTime {
+  font-size: 12px;
+  color: #888;
+  margin-top: 3px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.badgeBlue { background: #E6F1FB; color: #0C447C; }
+.badgeGreen { background: #EAF3DE; color: #27500A; }
+.badgeAmber { background: #FAEEDA; color: #633806; }
+.badgeGray { background: #f0f0ee; color: #555; }
+
+.empty {
+  font-size: 13px;
+  color: #aaa;
+  padding: 10px 0;
+}
